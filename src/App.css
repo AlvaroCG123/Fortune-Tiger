@@ -1,0 +1,101 @@
+#root {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.logo{
+  height: 250px;
+  width: 250px;
+  border: 8px solid rgb(232, 153, 25);
+  border-radius: 16px;
+}
+
+header h1{
+  font-size: 100px;
+  color: orange;
+}
+
+.otralogo{
+  height: 250px;
+  width: 350px;
+}
+
+header{
+  padding: 20px 0px 20px 0px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: green;
+}
+
+.hr{
+  background-color: orange;
+  height: 10px;
+  width: 100%;
+}
+
+.sec1{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: green;
+  padding-bottom: 50px;
+}
+
+.dados{
+
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+
+.dado1, .dado2{
+  margin-top: 50px;
+  padding-top: 27px;
+  text-align: center;
+  color: white;
+  font-size: 100px;
+  background-color: red;
+  height: 200px;
+  width: 200px;
+}
+
+main button{
+  margin-top: 50px;
+  background-color: orange;
+  height: 70px;
+  width: 200px;
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+}
+
+main button:hover{
+  background-color: rgb(177, 116, 2);
+}
+
+.regrasSec{
+  background-color: green;
+  padding: 20px;
+}
+
+.escritas{
+  margin: 20px;
+}
+
+h3{
+  color: orange;
+}
+
+.escritas p{
+  margin-bottom: 10px;
+  color: orange;
+  font-weight: 500;
+}
